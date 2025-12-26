@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NexChatLocal | Anonymous P2P Video for End user</title>
+
+   
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .glass { background: rgba(255, 255, 255, 0.1); backdrop-filter: blur(10px); }
+        
+        /* You can use this single class to control all sections at once */
+        .nex-section {
+            transition: all 0.3s ease;
+        }
+    </style>
+</head>
+<body class="bg-slate-900 text-yellow-400 min-h-screen flex flex-col">
+
+    <nav class="nex-section p-6 flex justify-between items-center border-b border-slate-800">
+        <h1 class="text-2xl font-bold bg-gradient-to-r from-blue-400 to-emerald-400 bg-clip-text text-transparent">
+            NexChat with Local
+        </h1>
+        <div class="flex items-center space-x-4 ">
+            <span class="flex items-center text-sm text-slate-400 uppercase tracking-wider font-semibold">
+                <span class="w-2 h-2 bg-emerald-500 rounded-full mr-2 animate-pulse"></span>
+                5,000 Users Online
+            </span>
+        </div>
+    </nav>
+
+    <main class="nex-section flex-grow flex flex-col items-center justify-center p-6 text-center">
+        <div class="max-w-3xl">
+            <h1 class="text-8xl md:text-6xl font-extrabold mb-6 leading-tight ">
+                Talk to strangers, <br/>
+                <span class="text-blue-500 uppercase">instantly!!.</span>
+            </h1>
+            <p class="text-slate-400 text-lg mb-10 max-w-xl mx-auto">
+                Connect with people around the world using encrypted P2P WebRTC technology. 
+                No registration. No tracking. Just conversation.
+            </p>
+
+            <div class="flex flex-col md:flex-row gap-4 justify-center items-center">
+                <a href="media.html" 
+                   class="group relative inline-flex items-center justify-center px-8 py-4 font-bold text-white transition-all duration-200 bg-blue-600 font-pj rounded-xl focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-gray-900 hover:bg-blue-500 w-full md:w-auto uppercase tracking-wide">
+                    Start Video Chat
+                    <svg class="w-5 h-5 ml-2 -mr-1" fill="currentColor" viewBox="0 0 20 20">
+                        <path fill-rule="evenodd" d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z" clip-rule="evenodd"></path>
+                    </svg>
+                </a>
+                
+                <button class="px-8 py-4 font-bold text-slate-300 transition-all duration-200 border border-slate-700 rounded-xl hover:bg-slate-800 hover:text-white w-full md:w-auto uppercase tracking-wide">
+                    Text Only
+                </button>
+            </div>
+
+            <p class="mt-8 text-xs text-slate-500 uppercase tracking-widest">
+                By clicking start, you agree to our community guidelines
+            </p>
+        </div>
+    </main>
+
+    <section class="nex-section bg-slate-800/50 py-12">
+        <div class="max-w-5xl mx-auto px-6 grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div class="p-4">
+                <h3 class="font-bold text-blue-400 mb-2 uppercase text-xs tracking-widest">End-to-End P2P</h3>
+                <p class="text-sm text-slate-400">Video data flows directly between users, never touching our servers.</p>
+            </div>
+            <div class="p-4">
+                <h3 class="font-bold text-emerald-400 mb-2 uppercase text-xs tracking-widest">Completely Anonymous</h3>
+                <p class="text-sm text-slate-400">No account required. We don't store IP addresses or chat logs.</p>
+            </div>
+            <div class="p-4">
+                <h3 class="font-bold text-purple-400 mb-2 uppercase text-xs tracking-widest">Global Matching</h3>
+                <p class="text-sm text-slate-400">Our smart signaling server pairs you with the best available peer.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="nex-section p-6 text-center text-slate-500 text-sm">
+        &copy; 2025 NexChat. Built with WebRTC.
+    </footer>
+</body>
+
+</html>
